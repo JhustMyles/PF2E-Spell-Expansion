@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MultiEffectInfos UUID="d19832a0-165f-40c7-9b09-d71d9415ca92" OwnerUUID="6306dee9-0850-4e60-9e10-ecede493754a" Name="PF2E_BLESSED_BOUNDARY_AuraEffect_8">
+  <EffectInfo UUID="10040e2b-0b9f-4693-8aaf-54e617fcaa95" EffectResourceGuid="c2aea695-d2fc-dc0b-11d0-5a6f098396ed" DetachSource="false" DetachTarget="false" KeepRotation="false" UseOrientDirection="false" UseDistance="false" UseScaleOverride="false" KeepScale="false" MainHand="false" OffHand="false" MinDistance="0" MaxDistance="0" BindSourceTo="SourceEntity" BindTargetTo="TargetEntity" Pivot="Target" Enabled="true" DamageType="None" VerbalIntent="None" TargetBone="Dummy_Root" SourceCheckEquipmentTagConditions="true" TargetCheckEquipmentTagConditions="true" />
+</MultiEffectInfos>

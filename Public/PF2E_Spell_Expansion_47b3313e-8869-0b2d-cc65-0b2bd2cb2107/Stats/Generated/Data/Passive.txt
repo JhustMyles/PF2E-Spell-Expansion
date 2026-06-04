@@ -1,17 +1,6 @@
 new entry "ATTACK SPELL PASSIVES"
 type "PassiveData"
 
-new entry "SureStrike"
-type "PassiveData"
-using "TrueStrike"
-data "DisplayName" "ha953f412g65f1g9849g6350g0f89149ad36b;1"
-data "Description" "hc166032dgcf55geca3g0190g9605310d2013;1"
-data "Icon" "Spell_Divination_TrueStrike"
-data "PriorityOrder" "2"
-data "Properties" "Highlighted"
-data "Conditions" "IsAttack() and HasStatus('SURE_STRIKE',context.Target,context.Source);"
-data "StatsFunctors" "ApplyStatus(PASSIVE_TRUE_STRIKE,100,0);RemoveStatus(SURE_STRIKE);RemoveStatus(SELF,SURE_STRIKE_OWNER)"
-
 new entry "FIRE SPELL PASSIVES"
 type "PassiveData"
 
@@ -37,6 +26,19 @@ data "StatsFunctorContext" "OnAttacked"
 data "Conditions" "IsMeleeAttack() and HasDamageEffectFlag(DamageFlags.Hit)"
 data "StatsFunctors" "ApplyStatus(PASSIVE_FIRE_SHIELD_WARM,100,0);ApplyStatus(SELF,PASSIVE_FIRE_SHIELD_WARM_ATTACKER,100,0);DealDamage(SWAP,3d6, Fire,Magical)"
 
+new entry "ShieldBreakFire4"
+type "PassiveData"
+using "ShieldBreakCommon"
+data "DescriptionParams" "N/A;40"
+
+new entry "ShieldBreakFire6"
+type "PassiveData"
+using "ShieldBreakFire4"
+data "DescriptionParams" "N/A;50"
+
+new entry "BUFF"
+type "PassiveData"
+
 new entry "CONJURATION"
 type "PassiveData"
 
@@ -57,4 +59,15 @@ data "Boosts" "ProficiencyBonus(SavingThrow, Constitution);ProficiencyBonus(Savi
 data "StatsFunctorContext" "OnTurn"
 data "Conditions" "TurnBased()"
 data "StatsFunctors" "AI_IGNORE:IF( not (HasDashStatus() or HasStatus('STRIDE') or HasStatus('DISENGAGE')) ):ApplyStatus(DEBUG_RESET_MOVE,100,-1); IF( HasDashStatus() or HasStatus('STRIDE') or HasStatus('DISENGAGE') ):UseActionResource(ActionPoint,0.5,0)"
+
+new entry "AURA"
+type "PassiveData"
+
+new entry "EthericShards_Passive"
+type "PassiveData"
+data "DisplayName" "h0fa637e5g320cg9e85g116fg38abce262bed;1"
+data "Icon" "Spell_Transmutation_SpikeGrowth"
+data "PriorityOrder" "2"
+data "StatsFunctorContext" "OnMovedDistance"
+data "StatsFunctors" "ApplyStatus(SELF,EthericShards_Damage,100,0)"
 

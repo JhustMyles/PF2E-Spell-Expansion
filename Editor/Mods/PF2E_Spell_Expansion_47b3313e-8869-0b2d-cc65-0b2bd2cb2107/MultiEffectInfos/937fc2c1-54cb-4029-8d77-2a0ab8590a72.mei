@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<MultiEffectInfos UUID="937fc2c1-54cb-4029-8d77-2a0ab8590a72" OwnerUUID="6306dee9-0850-4e60-9e10-ecede493754a" Name="PF2E_CAVE_FANGS_AuraEffect">
+  <EffectInfo UUID="c1b5f122-415c-4d08-a008-393802b71705" EffectResourceGuid="aa01fe21-ee23-fe69-a282-567b862c8cca" DetachSource="true" DetachTarget="false" KeepRotation="false" UseOrientDirection="false" UseDistance="false" UseScaleOverride="false" KeepScale="true" MainHand="false" OffHand="false" MinDistance="0" MaxDistance="0" BindSourceTo="SourceEntity" BindTargetTo="TargetEntity" Pivot="Target" Enabled="true" DamageType="None" VerbalIntent="None" TargetBone="Dummy_Root" SourceCheckEquipmentTagConditions="true" TargetCheckEquipmentTagConditions="true" />
+</MultiEffectInfos>

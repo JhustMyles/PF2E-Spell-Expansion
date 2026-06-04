@@ -73,7 +73,7 @@
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="Gustav"/>
-                            <attribute id="MD5" type="LSString" value="066354a64ec5ea5ee70b475f14b510ea"/>
+                            <attribute id="MD5" type="LSString" value="49388ba97ebb59bc4746bd33aa5538cc"/>
                             <attribute id="Name" type="LSString" value="Gustav"/>
                             <attribute id="PublishHandle" type="uint64" value="0"/>
                             <attribute id="UUID" type="guid" value="991c9c7a-fb80-40cb-8f0d-b92d4e80e9b1"/>
@@ -81,11 +81,11 @@
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="GustavDev"/>
-                            <attribute id="MD5" type="LSString" value="e60af947c16ab73cc7a0aab9eaa4fe1a"/>
+                            <attribute id="MD5" type="LSString" value="8d5c1594b20c2cd0600ea84efb1ad916"/>
                             <attribute id="Name" type="LSString" value="GustavDev"/>
                             <attribute id="PublishHandle" type="uint64" value="0"/>
                             <attribute id="UUID" type="guid" value="28ac9ce2-2aba-8cda-b3b5-6e922f71b6b8"/>
-                            <attribute id="Version64" type="int64" value="145241946983074840"/>
+                            <attribute id="Version64" type="int64" value="145242591228395316"/>
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="GustavX"/>
@@ -93,15 +93,15 @@
                             <attribute id="Name" type="LSString" value="GustavX"/>
                             <attribute id="PublishHandle" type="uint64" value="0"/>
                             <attribute id="UUID" type="guid" value="cb555efe-2d9e-131f-8195-a89329d218ea"/>
-                            <attribute id="Version64" type="int64" value="145241946983074840"/>
+                            <attribute id="Version64" type="int64" value="145241946983300916"/>
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="Pathfinder2ndEdition_dda83752-5c01-30f9-6a09-824c7e182090"/>
-                            <attribute id="MD5" type="LSString" value="889f97c126f6b628ab59f90338639b69"/>
+                            <attribute id="MD5" type="LSString" value="d6fd7214da8d8c7165f417a134199662"/>
                             <attribute id="Name" type="LSString" value="Pathfinder 2nd Edition"/>
                             <attribute id="PublishHandle" type="uint64" value="4330140"/>
                             <attribute id="UUID" type="guid" value="dda83752-5c01-30f9-6a09-824c7e182090"/>
-                            <attribute id="Version64" type="int64" value="36873221949095939"/>
+                            <attribute id="Version64" type="int64" value="37295445151580161"/>
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="ImpUI_26922ba9-6018-5252-075d-7ff2ba6ed879"/>
@@ -113,19 +113,19 @@
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="AnimationUnlocker_7131033f-821a-3993-dad4-5bc235cbeb3b"/>
-                            <attribute id="MD5" type="LSString" value="288e0c6ad7712a6c738e684f76ebbe1c"/>
+                            <attribute id="MD5" type="LSString" value="bded53e68e386686a67124e7bbeebfa9"/>
                             <attribute id="Name" type="LSString" value="AnimationUnlocker"/>
                             <attribute id="PublishHandle" type="uint64" value="4893472"/>
                             <attribute id="UUID" type="guid" value="7131033f-821a-3993-dad4-5bc235cbeb3b"/>
-                            <attribute id="Version64" type="int64" value="36028803461414912"/>
+                            <attribute id="Version64" type="int64" value="36028805608898561"/>
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="Pathfinder2eRunes_dcfbbbc8-3055-550e-d8df-37129915490e"/>
-                            <attribute id="MD5" type="LSString" value="43a49bda79bfdfc495095c957ac20b1d"/>
+                            <attribute id="MD5" type="LSString" value="7ad92e74e88cea8a403b50488cb8e79f"/>
                             <attribute id="Name" type="LSString" value="Pathfinder 2e Runes"/>
                             <attribute id="PublishHandle" type="uint64" value="5093075"/>
                             <attribute id="UUID" type="guid" value="dcfbbbc8-3055-550e-d8df-37129915490e"/>
-                            <attribute id="Version64" type="int64" value="36028797018964005"/>
+                            <attribute id="Version64" type="int64" value="36169540949770243"/>
                         </node>
                         <node id="ModuleShortDesc">
                             <attribute id="Folder" type="LSString" value="Engine"/>
@@ -141,10 +141,10 @@
                     <attribute id="Author" type="LSString" value=""/>
                     <attribute id="CharacterCreationLevelName" type="FixedString" value=""/>
                     <attribute id="Description" type="LSString" value="An expansion on the spells added by the Pathfinder 2E Conversion mod by Kraken and Mirage. Requires that mod as a base!"/>
-                    <attribute id="FileSize" type="uint64" value="0"/>
+                    <attribute id="FileSize" type="uint64" value="35755006"/>
                     <attribute id="Folder" type="LSString" value="PF2E_Spell_Expansion_47b3313e-8869-0b2d-cc65-0b2bd2cb2107"/>
                     <attribute id="LobbyLevelName" type="FixedString" value=""/>
-                    <attribute id="MD5" type="LSString" value="f00cb607aecaa1693a017a93444b7df7"/>
+                    <attribute id="MD5" type="LSString" value="cbb65082328e6d38e3ec253b602b3594"/>
                     <attribute id="MenuLevelName" type="FixedString" value=""/>
                     <attribute id="Name" type="LSString" value="PF2E Spell Expansion"/>
                     <attribute id="NumPlayers" type="uint8" value="4"/>
@@ -152,7 +152,7 @@
                     <attribute id="PublishHandle" type="uint64" value="5245274"/>
                     <attribute id="StartupLevelName" type="FixedString" value=""/>
                     <attribute id="UUID" type="FixedString" value="47b3313e-8869-0b2d-cc65-0b2bd2cb2107"/>
-                    <attribute id="Version64" type="int64" value="36028797018964447"/>
+                    <attribute id="Version64" type="int64" value="36028797018964769"/>
                     <children>
                         <node id="PublishVersion">
                             <attribute id="Version64" type="int64" value="144255927718583632"/>
